@@ -1,0 +1,1 @@
+export const BaseUrl='https://expensetrackerserver-7hmr.onrender.com'
